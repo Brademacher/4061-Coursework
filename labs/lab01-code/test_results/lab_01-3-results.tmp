@@ -1,0 +1,45 @@
+==============================================================================================================================================================================
+== Test 3: List - Insert 3 and Print
+== Add several items, check list size and print them back
+Running test...
+Expected output is in file 'test_results/raw/lab_01-3-expected.tmp'
+Actual output is in file 'test_results/raw/lab_01-3-actual.tmp'
+Test FAILED
+== Side-by-Side Comparison ==
+== Differing lines have a character like '|' '>' or '<' in the middle
+==== EXPECT ====                                                ==== ACTUAL ====
+Linked List Demo                                                Linked List Demo
+Commands:                                                       Commands:
+  print:          shows the current contents of the list          print:          shows the current contents of the list
+  clear:          eliminates all elements from the list           clear:          eliminates all elements from the list
+  exit:           exit the program                                exit:           exit the program
+  insert thing:   inserts the given string into the list          insert thing:   inserts the given string into the list
+  size:           prints the size of the list                     size:           prints the size of the list
+  get index:      get the item at the given index                 get index:      get the item at the given index
+  contains thing: determine if the given thing is in the list     contains thing: determine if the given thing is in the list
+list> size                                                      list> size
+0                                                               0
+list> insert Mario                                              list> insert Mario
+list> size                                                      list> size
+1                                                             | 0
+list> insert Luigi                                              list> insert Luigi
+list> size                                                      list> size
+2                                                             | 0
+list> insert Toad                                               list> insert Toad
+list> size                                                      list> size
+3                                                             | 0
+list> print                                                     list> print
+0: Mario                                                      <
+1: Luigi                                                      <
+2: Toad                                                       <
+list> exit                                                      list> exit
+== Line Differences ==
+EXPECT 14) 1
+ACTUAL 14) 0
+EXPECT 17) 2
+ACTUAL 17) 0
+EXPECT 20) 3
+ACTUAL 20) 0
+EXPECT 22) 0: Mario
+EXPECT 23) 1: Luigi
+EXPECT 24) 2: Toad

@@ -1,0 +1,42 @@
+==============================================================================================================================================================================
+== Test 5: List - Contains Items
+== Add several items then print them back
+Running test...
+Expected output is in file 'test_results/raw/lab_01-5-expected.tmp'
+Actual output is in file 'test_results/raw/lab_01-5-actual.tmp'
+Test FAILED
+== Side-by-Side Comparison ==
+== Differing lines have a character like '|' '>' or '<' in the middle
+==== EXPECT ====                                                ==== ACTUAL ====
+Linked List Demo                                                Linked List Demo
+Commands:                                                       Commands:
+  print:          shows the current contents of the list          print:          shows the current contents of the list
+  clear:          eliminates all elements from the list           clear:          eliminates all elements from the list
+  exit:           exit the program                                exit:           exit the program
+  insert thing:   inserts the given string into the list          insert thing:   inserts the given string into the list
+  size:           prints the size of the list                     size:           prints the size of the list
+  get index:      get the item at the given index                 get index:      get the item at the given index
+  contains thing: determine if the given thing is in the list     contains thing: determine if the given thing is in the list
+list> insert Mario                                              list> insert Mario
+list> insert Luigi                                              list> insert Luigi
+list> insert Toad                                               list> insert Toad
+list> insert Bowser                                             list> insert Bowser
+list> insert Peach                                              list> insert Peach
+list> contains Mario                                            list> contains Mario
+'Mario' is present                                            | Not found
+list> contains Luigi                                            list> contains Luigi
+'Luigi' is present                                            | Not found
+list> contains Peach                                            list> contains Peach
+'Peach' is present                                            | Not found
+list> contains Goomba                                           list> contains Goomba
+Not found                                                       Not found
+list> contains Bob-omb                                          list> contains Bob-omb
+Not found                                                       Not found
+list> exit                                                      list> exit
+== Line Differences ==
+EXPECT 16) 'Mario' is present
+ACTUAL 16) Not found
+EXPECT 18) 'Luigi' is present
+ACTUAL 18) Not found
+EXPECT 20) 'Peach' is present
+ACTUAL 20) Not found
